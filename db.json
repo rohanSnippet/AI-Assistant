@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1,
+        "name": "Shamaitabh",
+        "Salary": 80000,
+        "department": "IT"
+    },
+    {
+        "id": 2,
+        "name": "Ramesh",
+        "Salary": 80000,
+        "department": "HR"
+    },
+    {
+        "id": 3,
+        "name": "Suresh",
+        "Salary": 150000,
+        "department": "Finance"
+    },
+    {
+        "id": 4,
+        "name": "Rohit",
+        "Salary": 74600,
+        "department": "Marketing"
+    },
+    {
+        "id": 5,
+        "name": "Pranav",
+        "Salary": 42300,
+        "department": "IT"
+    },
+    {
+        "id": 6,
+        "name": "Sumit",
+        "Salary": 35000,
+        "department": "Operations"
+    },
+    {
+        "id": 7,
+        "name": "Karan",
+        "Salary": 38000,
+        "department": "Sales"
+    },
+    {
+        "id": 8,
+        "name": "Sudheer",
+        "Salary": 100000,
+        "department": "Support"
+    },
+    {
+        "id": 9,
+        "name": "Rajesh",
+        "Salary": 105000,
+        "department": "IT"
+    }
+]
